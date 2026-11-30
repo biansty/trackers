@@ -3708,6 +3708,8 @@ https://tracker.itscraftsoftware.my.id/announce
 
 https://tracker.jdx3.org/announce
 
+https://tracker.jdx3.org:443/announce
+
 https://tracker.jiesen.life:8443/announce
 
 https://tracker.jobser.eu/announce
@@ -4979,6 +4981,8 @@ udp://217.156.123.49:1337/announce
 udp://217.30.10.77:6969/announce
 
 udp://217.60.21.180:6969/announce
+
+udp://217.60.21.96:6969/announce
 
 udp://220.130.15.30:6969/announce
 
