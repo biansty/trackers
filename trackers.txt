@@ -3508,8 +3508,6 @@ https://tr.bangumi.moe:9696/announce
 
 https://tr.burnabyhighstar.com/announce
 
-https://tr.burnabyhighstar.com:443/announce
-
 https://tr.doogh.club/announce
 
 https://tr.fuckbitcoin.xyz/announce
@@ -3901,6 +3899,8 @@ https://tracker.yggleak.top/announce
 https://tracker.yoshi210.com:6969/announce
 
 https://tracker.yume-hatsuyuki.moe/announce
+
+https://tracker.yume-hatsuyuki.moe:443/announce
 
 https://tracker.zhuqiy.com/announce
 
