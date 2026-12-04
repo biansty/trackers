@@ -2878,8 +2878,6 @@ http://tracker.xiaoduola.xyz:6969/announce
 
 http://tracker.xn--djrq4gl4hvoi.top/announce
 
-http://tracker.xn--djrq4gl4hvoi.top:80/announce
-
 http://tracker.ygg.okade.pro:1337/announce
 
 http://tracker.ygsub.com:6969/announce
@@ -3500,8 +3498,6 @@ https://tr.abiir.top:443/announce
 
 https://tr.abir.ga/announce
 
-https://tr.abir.ga:443/announce
-
 https://tr.abirxo.cf/announce
 
 https://tr.bangumi.moe:6969/announce
@@ -3711,6 +3707,8 @@ https://tracker.isbigdick.cc.cd/announce
 https://tracker.itscraftsoftware.my.id/announce
 
 https://tracker.jdx3.org/announce
+
+https://tracker.jdx3.org:443/announce
 
 https://tracker.jiesen.life:8443/announce
 
