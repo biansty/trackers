@@ -2310,6 +2310,8 @@ http://sparkle.ghostchu-services.top:443/announce
 
 http://speedtest.iperson.xyz:6969/announce
 
+http://static.nyap2p.com:8080/announce
+
 http://sugoi.pomf.se/announce
 
 http://sukebei.tracker.wf:8888/announce
@@ -3500,6 +3502,8 @@ https://tr.abiir.top:443/announce
 
 https://tr.abir.ga/announce
 
+https://tr.abir.ga:443/announce
+
 https://tr.abirxo.cf/announce
 
 https://tr.bangumi.moe:6969/announce
@@ -3667,6 +3671,8 @@ https://tracker.fr.eu.org/announce
 https://tracker.gbitt.info/announce
 
 https://tracker.gcrenwp.top/announce
+
+https://tracker.gcrenwp.top:443/announce
 
 https://tracker.gcrreen.xyz/announce
 
@@ -3957,6 +3963,8 @@ https://trunker.ghostchu-services.top/announce
 https://ttk.pp.ua/announce
 
 https://ttracker.just-h.party/announce
+
+https://tycho.sytes.net:443/announce
 
 https://voxhost.fr/announce
 
