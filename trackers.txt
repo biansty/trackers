@@ -3964,6 +3964,8 @@ https://ttk.pp.ua/announce
 
 https://ttracker.just-h.party/announce
 
+https://tycho.sytes.net/announce
+
 https://tycho.sytes.net:443/announce
 
 https://voxhost.fr/announce
