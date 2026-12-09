@@ -2258,8 +2258,6 @@ http://retracker.xxtor.com/announce
 
 http://retracker01-msk-virt.corbina.net/announce
 
-http://retracker01-msk-virt.corbina.net:80/announce
-
 http://rfc5746.mywaifu.best:6969/announce
 
 http://rotracker.ohys.net/announce
@@ -3504,8 +3502,6 @@ https://tr.abiir.top:443/announce
 
 https://tr.abir.ga/announce
 
-https://tr.abir.ga:443/announce
-
 https://tr.abirxo.cf/announce
 
 https://tr.bangumi.moe:6969/announce
@@ -3913,8 +3909,6 @@ https://tracker.yume-hatsuyuki.moe/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
 
 https://tracker.zhuqiy.com/announce
-
-https://tracker.zhuqiy.com:443/announce
 
 https://tracker.zhuqiy.top/announce
 
