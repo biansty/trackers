@@ -2258,6 +2258,8 @@ http://retracker.xxtor.com/announce
 
 http://retracker01-msk-virt.corbina.net/announce
 
+http://retracker01-msk-virt.corbina.net:80/announce
+
 http://rfc5746.mywaifu.best:6969/announce
 
 http://rotracker.ohys.net/announce
@@ -2431,6 +2433,8 @@ http://tr.cili001.com70/announce
 http://tr.cili001.com:8070/announce
 
 http://tr.highstar.shop/announce
+
+http://tr.highstar.shop:80/announce
 
 http://tr.kxmp.cf/announce
 
@@ -2882,6 +2886,8 @@ http://tracker.xiaoduola.xyz:6969/announce
 
 http://tracker.xn--djrq4gl4hvoi.top/announce
 
+http://tracker.xn--djrq4gl4hvoi.top:80/announce
+
 http://tracker.ygg.okade.pro:1337/announce
 
 http://tracker.ygsub.com:6969/announce
@@ -3009,6 +3015,8 @@ http://widemus.de:6969/announce
 http://wtorrent.manalejandro.com:443/announce
 
 http://www.all4nothin.net/announce
+
+http://www.all4nothin.net:80/announce.php
 
 http://www.ansktracker.net/announce
 
