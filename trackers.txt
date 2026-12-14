@@ -3762,6 +3762,8 @@ https://tracker.lilithraws.org/announce
 
 https://tracker.linvk.com/announce
 
+https://tracker.linvk.com:443/announce
+
 https://tracker.logirl.moe/announce
 
 https://tracker.loli.co.nz/announce
@@ -3915,6 +3917,8 @@ https://tracker.yume-hatsuyuki.moe/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
 
 https://tracker.zhuqiy.com/announce
+
+https://tracker.zhuqiy.com:443/announce
 
 https://tracker.zhuqiy.top/announce
 
