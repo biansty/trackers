@@ -3504,6 +3504,8 @@ https://tr.abiir.top:443/announce
 
 https://tr.abir.ga/announce
 
+https://tr.abir.ga:443/announce
+
 https://tr.abirxo.cf/announce
 
 https://tr.bangumi.moe:6969/announce
@@ -3511,6 +3513,8 @@ https://tr.bangumi.moe:6969/announce
 https://tr.bangumi.moe:9696/announce
 
 https://tr.burnabyhighstar.com/announce
+
+https://tr.burnabyhighstar.com:443/announce
 
 https://tr.doogh.club/announce
 
