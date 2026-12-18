@@ -2892,6 +2892,8 @@ http://tracker.xiaoduola.xyz:6969/announce
 
 http://tracker.xn--djrq4gl4hvoi.top/announce
 
+http://tracker.xn--djrq4gl4hvoi.top:80/announce
+
 http://tracker.ygg.okade.pro:1337/announce
 
 http://tracker.ygsub.com:6969/announce
@@ -3299,6 +3301,8 @@ https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).udp
 https://edge-team.cc/announce
 
 https://edgev.duckdns.org/announce
+
+https://edgev.duckdns.org:443/announce
 
 https://evening-badlands-6215.herokuapp.com/announce
 
@@ -3767,8 +3771,6 @@ https://tracker.lilithraws.cf/announce
 https://tracker.lilithraws.org/announce
 
 https://tracker.linvk.com/announce
-
-https://tracker.linvk.com:443/announce
 
 https://tracker.logirl.moe/announce
 
