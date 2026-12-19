@@ -2894,8 +2894,6 @@ http://tracker.xiaoduola.xyz:6969/announce
 
 http://tracker.xn--djrq4gl4hvoi.top/announce
 
-http://tracker.xn--djrq4gl4hvoi.top:80/announce
-
 http://tracker.ygg.okade.pro:1337/announce
 
 http://tracker.ygsub.com:6969/announce
@@ -3528,8 +3526,6 @@ https://tr.bangumi.moe:9696/announce
 
 https://tr.burnabyhighstar.com/announce
 
-https://tr.burnabyhighstar.com:443/announce
-
 https://tr.doogh.club/announce
 
 https://tr.fuckbitcoin.xyz/announce
@@ -3981,8 +3977,6 @@ https://ttk.pp.ua/announce
 https://ttracker.just-h.party/announce
 
 https://tycho.sytes.net/announce
-
-https://tycho.sytes.net:443/announce
 
 https://voxhost.fr/announce
 
