@@ -3526,8 +3526,6 @@ https://tr.bangumi.moe:9696/announce
 
 https://tr.burnabyhighstar.com/announce
 
-https://tr.burnabyhighstar.com:443/announce
-
 https://tr.doogh.club/announce
 
 https://tr.fuckbitcoin.xyz/announce
