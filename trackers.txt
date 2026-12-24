@@ -3304,6 +3304,8 @@ https://edge-team.cc/announce
 
 https://edgev.duckdns.org/announce
 
+https://edgev.duckdns.org:443/announce
+
 https://evening-badlands-6215.herokuapp.com/announce
 
 https://explodie.org:6969/announce
@@ -3515,8 +3517,6 @@ https://tr.abiir.top/announce
 https://tr.abiir.top:443/announce
 
 https://tr.abir.ga/announce
-
-https://tr.abir.ga:443/announce
 
 https://tr.abirxo.cf/announce
 
