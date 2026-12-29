@@ -3310,8 +3310,6 @@ https://edge-team.cc/announce
 
 https://edgev.duckdns.org/announce
 
-https://edgev.duckdns.org:443/announce
-
 https://evening-badlands-6215.herokuapp.com/announce
 
 https://explodie.org:6969/announce
@@ -3523,6 +3521,8 @@ https://tr.abiir.top/announce
 https://tr.abiir.top:443/announce
 
 https://tr.abir.ga/announce
+
+https://tr.abir.ga:443/announce
 
 https://tr.abirxo.cf/announce
 
@@ -6654,6 +6654,8 @@ udp://tracker.1h.is:1337/announce
 
 udp://tracker.23794.top:6969/announce
 
+udp://tracker.2550505.my:6969/announce
+
 udp://tracker.4.babico.name.tr:3131/announce
 
 udp://tracker.6.babico.name.tr:6969/announce
@@ -7367,3 +7369,5 @@ wss://tracker.openwebtorrent.com/announce
 wss://tracker.openwebtorrent.com:443/announce
 
 wss://tracker.webtorrent.dev/announce
+
+wss://webtorrent.opentrackr.com:443/announce
