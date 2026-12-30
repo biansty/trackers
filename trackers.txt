@@ -2482,6 +2482,8 @@ http://tracker.23794.top:6969/announce
 
 http://tracker.2550505.my/announce
 
+http://tracker.2550505.my:80/announce
+
 http://tracker.acgnx.se/announce
 
 http://tracker.aibt.xyz:900/announce
@@ -3597,8 +3599,6 @@ https://tracker.amelia.fun/announce
 https://tracker.anibt.net/announce
 
 https://tracker.augrains.com/announce
-
-https://tracker.augrains.com:443/announce
 
 https://tracker.babico.name.tr/announce
 
