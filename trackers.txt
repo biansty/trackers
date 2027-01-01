@@ -1978,6 +1978,8 @@ http://fleira.no:6969/announce
 
 http://fosstorrents.com:6969/announce
 
+http://freepbx-saltocasa.ddns.net:19000/announce
+
 http://freerainbowtables.com:6969/announce
 
 http://freetracker.i2p:7331/announce
@@ -3599,6 +3601,8 @@ https://tracker.amelia.fun/announce
 https://tracker.anibt.net/announce
 
 https://tracker.augrains.com/announce
+
+https://tracker.augrains.com:443/announce
 
 https://tracker.babico.name.tr/announce
 
@@ -7257,6 +7261,8 @@ udp://uploads.gamecoast.net:6969/announce
 udp://us-tracker.publictracker.xyz:6969/announce
 
 udp://utracker.ghostchu-services.top:6969/announce
+
+udp://utracker.pbh-btn.com:6969/announce
 
 udp://v1046920.hosted-by-vdsina.ru:6969/announce
 
